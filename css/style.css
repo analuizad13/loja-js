@@ -2,12 +2,14 @@
 * {
   box-sizing: border-box;
 }
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
   background-color: #f4f6f8;
   color: #333;
 }
+
 .cabecalho {
   display: flex;
   justify-content: space-between;
@@ -17,12 +19,15 @@ body {
   background-color: #263238;
   color: white;
 }
+
 .cabecalho h1 {
   margin: 0;
 }
+
 .carrinho {
   font-weight: bold;
 }
+
 #quantidade-carrinho {
   display: inline-block;
   min-width: 24px;
@@ -32,11 +37,13 @@ body {
   color: #222;
   text-align: center;
 }
+
 .container {
   width: 90%;
   max-width: 1200px;
   margin: 30px auto;
 }
+
 .grade-produtos {
   display: grid;
   grid-template-columns: repeat(
@@ -45,6 +52,7 @@ body {
   );
   gap: 20px;
 }
+
 .card-produto {
   display: flex;
   flex-direction: column;
@@ -54,26 +62,31 @@ body {
   box-shadow: 0 2px 8px #00000015;
   transition: transform 0.2s;
 }
+
 .card-produto:hover {
   transform: translateY(-4px);
 }
+
 .imagem-produto {
   width: 100%;
   height: 180px;
   object-fit: contain;
   margin-bottom: 15px;
 }
+
 .titulo-produto {
   font-size: 16px;
   line-height: 1.4;
   flex-grow: 1;
 }
+
 .preco-produto {
   font-size: 20px;
   font-weight: bold;
   color: #2e7d32;
   margin: 12px 0;
 }
+
 .botao-carrinho {
   padding: 12px;
   border: none;
@@ -84,22 +97,27 @@ body {
   font-weight: bold;
   cursor: pointer;
 }
+
 .botao-carrinho:hover {
   background-color: #125ca1;
 }
+
 .botao-carrinho:focus-visible {
   outline: 3px solid #ff9800;
   outline-offset: 2px;
 }
+
 @media (max-width: 500px) {
   .cabecalho {
     flex-direction: column;
     align-items: flex-start;
   }
+
   .grade-produtos {
     grid-template-columns: 1fr;
   }
 }
+
 .botao-detalhes {
   display: block;
   margin-bottom: 10px;
@@ -112,13 +130,16 @@ body {
   font-size: 14px;
   font-weight: bold;
 }
+
 .botao-detalhes:hover {
   background-color: #eaf3fc;
 }
+
 .botao-detalhes:focus-visible {
   outline: 3px solid #ff9800;
   outline-offset: 2px;
 }
+
 .filtro-categorias {
   display: flex;
   align-items: center;
@@ -160,4 +181,30 @@ body {
     width: 100%;
     min-width: 0;
   }
+}
+
+.pesquisa-produtos {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.pesquisa-produtos label {
+  font-weight: bold;
+}
+
+.pesquisa-produtos input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: white;
+  color: #333;
+  font-size: 14px;
+}
+
+.pesquisa-produtos input:focus-visible {
+  outline: 3px solid #1976d2;
+  outline-offset: 2px;
 }
